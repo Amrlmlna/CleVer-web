@@ -13,6 +13,8 @@ export const metadata: Metadata = {
   description: "Create professional CVs in minutes with AI-powered suggestions.",
 };
 
+import Navigation from "@/components/Navigation";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -21,6 +23,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={outfit.variable}>
       <body className="antialiased bg-black text-white selection:bg-white selection:text-black font-sans">
+        <Navigation />
         {children}
       </body>
     </html>

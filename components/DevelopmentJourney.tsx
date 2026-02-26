@@ -16,9 +16,9 @@ const timelineData = [
     date: "Feb 2026"
   },
   {
-    title: "Pre-Publish (Beta)",
+    title: "Closed Testing",
     status: "In Progress",
-    description: "Distributing unsigned iOS/Android builds via GitHub. Gathering user feedback.",
+    description: "Testing on Google Play Store. Join Google Group and register as tester to participate.",
     current: true,
     date: "Now"
   },
